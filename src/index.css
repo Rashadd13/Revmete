@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --color-brand-bg: #03080c;
+  --color-brand-card: #08121a;
+  --color-brand-card-light: #0d1e2b;
+  --color-brand-border: #162a3d;
+  --color-brand-yellow: #fbaa19;
+  --color-brand-amber: #fbaa19;
+  --color-brand-purple: #818cf8;
+  --color-brand-green: #34d399;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: #f3f4f6;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #03080c;
+}
+::-webkit-scrollbar-thumb {
+  background: #162a3d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #fbaa19;
+}
+
+/* Grid background decoration */
+.grid-overlay {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(22, 42, 61, 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 42, 61, 0.2) 1px, transparent 1px);
+}
+
+/* Diagonal scanning visual or gradients */
+.radial-beam-hero {
+  background: radial-gradient(circle 800px at 50% -100px, rgba(251, 170, 25, 0.08), transparent 80%);
+}
+
+.radial-beam-footer {
+  background: radial-gradient(circle 600px at 50% 100%, rgba(129, 140, 248, 0.05), transparent 85%);
+}
+
+.glow-card-yellow:hover {
+  box-shadow: 0 0 25px rgba(251, 170, 25, 0.15);
+  border-color: rgba(251, 170, 25, 0.3);
+}
+
+.glow-card-purple:hover {
+  box-shadow: 0 0 25px rgba(129, 140, 248, 0.15);
+  border-color: rgba(129, 140, 248, 0.3);
+}
+
+.glow-card-green:hover {
+  box-shadow: 0 0 25px rgba(52, 211, 153, 0.15);
+  border-color: rgba(52, 211, 153, 0.3);
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+

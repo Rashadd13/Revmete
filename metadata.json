@@ -1,0 +1,6 @@
+{
+  "name": "revmete.",
+  "description": "Install an end-to-end performance-driven growth infrastructure to scale coaches, consultants, and service providers from six to seven figures and beyond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
